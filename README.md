@@ -35,9 +35,10 @@ people accountable for it, and a maintainable path through production.
   and a shared deterministic kernel. It generates inspectable hypotheses; it
   does not establish customer adoption, external calibration, or real-world
   outcomes.
-- [Mainland Dispatch](https://github.com/JovaniPink/mainland-dispatch) is a
-  separate public research lane for contextual China and U.S.-China coverage.
-  It is evidence of research method, not consulting delivery or customer impact.
+- [Mainland Dispatch](https://jovanipink.com/projects/mainland-dispatch) is a
+  private-source research notebook and evidence archive for contemporary China
+  and U.S.-China relations. It demonstrates a documented research method, not
+  consulting delivery, privileged intelligence, or customer impact.
 
 The public project catalog keeps project type, evidence context, maturity,
 evidence level, confidentiality, business model, distribution mode, and runtime
